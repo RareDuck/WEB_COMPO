@@ -119,3 +119,18 @@ figcaption { max-width: 36rem; margin-top: .75rem; font-size: .8rem; line-height
   html { scroll-behavior: auto; }
   .page-nav__arrow { transition: none; }
 }
+
+/* Reproductor de audio */
+.paper__audio {
+  display: block;
+  width: 90%;
+  max-width: 24rem;
+  height: 54px;
+  margin: 2rem 5% 0 auto;
+  border-radius: 999px;
+  background: #ffffff;
+  color-scheme: light;
+}
+.paper__audio::-webkit-media-controls-panel {
+  background-color: #ffffff;
+}
