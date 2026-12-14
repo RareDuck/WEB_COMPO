@@ -134,3 +134,5 @@ figcaption { max-width: 36rem; margin-top: .75rem; font-size: .8rem; line-height
 .paper__audio::-webkit-media-controls-panel {
   background-color: #ffffff;
 }
+
+.audio-missing{font-size:.875rem;text-align:left;margin:.75rem 0;}

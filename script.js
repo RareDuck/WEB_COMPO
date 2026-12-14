@@ -70,3 +70,15 @@ if (initialPage > 0) {
   requestAnimationFrame(() => goToPage(initialPage, 'auto'));
 }
 else setActivePage(0);
+
+// No bloquear la lectura si faltan los MP3 originales.
+document.querySelectorAll('.paper__audio').forEach(player => {
+  const source = player.querySelector('source');
+  const notice = player.nextElementSibling;
+  const showNotice = () => {
+    player.style.display = 'none';
+    if (notice?.classList.contains('audio-missing')) notice.hidden = false;
+  };
+  source?.addEventListener('error', showNotice, {once:true});
+  if (player.error || player.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) showNotice();
+});
